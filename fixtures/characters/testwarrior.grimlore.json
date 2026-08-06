@@ -1,0 +1,52 @@
+{
+  "id": "fighter20-barbarian10-high-level",
+  "name": "Testwarrior",
+  "portraitTokenId": "fighter",
+  "alignment": "TRUE_NEUTRAL",
+  "raceId": "human",
+  "fractionalBaseBonuses": true,
+  "baseAbilityScores": {
+    "values": {
+      "STR": 18,
+      "DEX": 14,
+      "CON": 16,
+      "INT": 10,
+      "WIS": 12,
+      "CHA": 10
+    }
+  },
+  "description": "High-level martial boundary character: Fighter 20 / Barbarian 10.",
+  "notes": "Strength starts at 18 and increases at character levels 4, 8, 12, 16, 20, 24, and 28. Fractional base bonuses are enabled. Expected level 30 BAB is +30; base saves before ability modifiers are Fortitude +17, Reflex +10, and Will +10.",
+  "levels": [
+    { "level": 1, "classId": "fighter" },
+    { "level": 2, "classId": "fighter" },
+    { "level": 3, "classId": "fighter" },
+    { "level": 4, "classId": "fighter", "abilityIncrease": "STR" },
+    { "level": 5, "classId": "fighter" },
+    { "level": 6, "classId": "fighter" },
+    { "level": 7, "classId": "fighter" },
+    { "level": 8, "classId": "fighter", "abilityIncrease": "STR" },
+    { "level": 9, "classId": "fighter" },
+    { "level": 10, "classId": "fighter" },
+    { "level": 11, "classId": "fighter" },
+    { "level": 12, "classId": "fighter", "abilityIncrease": "STR" },
+    { "level": 13, "classId": "fighter" },
+    { "level": 14, "classId": "fighter" },
+    { "level": 15, "classId": "fighter" },
+    { "level": 16, "classId": "fighter", "abilityIncrease": "STR" },
+    { "level": 17, "classId": "fighter" },
+    { "level": 18, "classId": "fighter" },
+    { "level": 19, "classId": "fighter" },
+    { "level": 20, "classId": "fighter", "abilityIncrease": "STR" },
+    { "level": 21, "classId": "barbarian" },
+    { "level": 22, "classId": "barbarian" },
+    { "level": 23, "classId": "barbarian" },
+    { "level": 24, "classId": "barbarian", "abilityIncrease": "STR" },
+    { "level": 25, "classId": "barbarian" },
+    { "level": 26, "classId": "barbarian" },
+    { "level": 27, "classId": "barbarian" },
+    { "level": 28, "classId": "barbarian", "abilityIncrease": "STR" },
+    { "level": 29, "classId": "barbarian" },
+    { "level": 30, "classId": "barbarian" }
+  ]
+}

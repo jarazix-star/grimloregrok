@@ -1,0 +1,1519 @@
+{
+    "id":  "herolab-testmage-high-level",
+    "name":  "Testmage",
+    "portraitTokenId":  "wizard",
+    "alignment":  "TRUE_NEUTRAL",
+    "raceId":  "human",
+    "fractionalBaseBonuses":  true,
+    "baseAbilityScores":  {
+                              "values":  {
+                                             "STR":  10,
+                                             "DEX":  14,
+                                             "CON":  10,
+                                             "INT":  18,
+                                             "WIS":  10,
+                                             "CHA":  10
+                                         }
+                          },
+    "description":  "Hero Lab parity character: Wizard 20 / Loremaster 10.",
+    "notes":  "Reference: C:/Users/coutu/Documents/Codex/Testmage.por. Intelligence starts at 18 and increases at character levels 4, 8, 12, 16, 20, 24, and 28 for a final score of 25. Dense export fixture: 293/293 skill points spent; 395 Core Wizard spells recorded; 50 daily spell slots prepared; 51 equipment entries.",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "acrobatics":  1,
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1,
+                                          "heal":  1,
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1,
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1,
+                                          "linguistics":  1,
+                                          "perception":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "improved_initiative"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  2,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "perform":  1,
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1
+                                      }
+                   },
+                   {
+                       "level":  3,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1,
+                                          "acrobatics":  1,
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "combat_casting"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  4,
+                       "classId":  "wizard",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1
+                                      }
+                   },
+                   {
+                       "level":  5,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "heal":  1,
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "spell_focus"
+                                           },
+                                           {
+                                               "slot":  "BONUS",
+                                               "featId":  "craft_wondrous_item"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  6,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1,
+                                          "linguistics":  1,
+                                          "perception":  1
+                                      }
+                   },
+                   {
+                       "level":  7,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "perform":  1,
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "spell_penetration"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  8,
+                       "classId":  "wizard",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1,
+                                          "acrobatics":  1,
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1
+                                      }
+                   },
+                   {
+                       "level":  9,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1,
+                                          "heal":  1,
+                                          "intimidate":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "toughness"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  10,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1,
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "BONUS",
+                                               "featId":  "empower_spell"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  11,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1,
+                                          "linguistics":  1,
+                                          "perception":  1,
+                                          "perform":  1,
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "greater_spell_focus"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  12,
+                       "classId":  "wizard",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1,
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1,
+                                          "acrobatics":  1,
+                                          "appraise":  1
+                                      }
+                   },
+                   {
+                       "level":  13,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "greater_spell_penetration"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  14,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "handle_animal":  1,
+                                          "heal":  1,
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1
+                                      }
+                   },
+                   {
+                       "level":  15,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1,
+                                          "linguistics":  1,
+                                          "perception":  1,
+                                          "perform":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "iron_will"
+                                           },
+                                           {
+                                               "slot":  "BONUS",
+                                               "featId":  "maximize_spell"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  16,
+                       "classId":  "wizard",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1,
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1
+                                      }
+                   },
+                   {
+                       "level":  17,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "acrobatics":  1,
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "craft_magic_arms_and_armor"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  18,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "fly":  1,
+                                          "handle_animal":  1,
+                                          "heal":  1,
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1
+                                      }
+                   },
+                   {
+                       "level":  19,
+                       "classId":  "wizard",
+                       "skillRanks":  {
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1,
+                                          "linguistics":  1,
+                                          "perception":  1,
+                                          "perform":  1,
+                                          "profession":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "craft_staff"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  20,
+                       "classId":  "wizard",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1,
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1,
+                                          "acrobatics":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "BONUS",
+                                               "featId":  "quicken_spell"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  21,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1,
+                                          "heal":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "extend_spell"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  22,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1,
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1
+                                      }
+                   },
+                   {
+                       "level":  23,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "linguistics":  1,
+                                          "perception":  1,
+                                          "perform":  1,
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1,
+                                          "survival":  1,
+                                          "swim":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "silent_spell"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  24,
+                       "classId":  "loremaster",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "use_magic_device":  1,
+                                          "acrobatics":  1,
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1
+                                      }
+                   },
+                   {
+                       "level":  25,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "heal":  1,
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1,
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "still_spell"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  26,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "linguistics":  1,
+                                          "perception":  1,
+                                          "perform":  1,
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1,
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1
+                                      }
+                   },
+                   {
+                       "level":  27,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "acrobatics":  1,
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1,
+                                          "heal":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "craft_rod"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  28,
+                       "classId":  "loremaster",
+                       "abilityIncrease":  "INT",
+                       "skillRanks":  {
+                                          "intimidate":  1,
+                                          "knowledge_arcana":  1,
+                                          "knowledge_dungeoneering":  1,
+                                          "knowledge_engineering":  1,
+                                          "knowledge_geography":  1,
+                                          "knowledge_history":  1,
+                                          "knowledge_local":  1,
+                                          "knowledge_nature":  1,
+                                          "knowledge_nobility":  1,
+                                          "knowledge_planes":  1,
+                                          "knowledge_religion":  1,
+                                          "linguistics":  1
+                                      }
+                   },
+                   {
+                       "level":  29,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "perception":  1,
+                                          "perform":  1,
+                                          "profession":  1,
+                                          "ride":  1,
+                                          "sense_motive":  1,
+                                          "sleight_of_hand":  1,
+                                          "spellcraft":  1,
+                                          "stealth":  1,
+                                          "survival":  1,
+                                          "swim":  1,
+                                          "use_magic_device":  1,
+                                          "acrobatics":  1
+                                      },
+                       "featChoices":  [
+                                           {
+                                               "slot":  "REGULAR",
+                                               "featId":  "craft_wand"
+                                           }
+                                       ]
+                   },
+                   {
+                       "level":  30,
+                       "classId":  "loremaster",
+                       "skillRanks":  {
+                                          "appraise":  1,
+                                          "bluff":  1,
+                                          "climb":  1,
+                                          "craft":  1,
+                                          "diplomacy":  1,
+                                          "disable_device":  1,
+                                          "disguise":  1,
+                                          "escape_artist":  1,
+                                          "fly":  1,
+                                          "handle_animal":  1,
+                                          "heal":  1,
+                                          "intimidate":  1
+                                      }
+                   }
+               ],
+    "spellcasting":  {
+                         "wizard":  {
+                                        "spellbook":  [
+                                                          "acid_splash",
+                                                          "arcane_mark",
+                                                          "bleed",
+                                                          "dancing_lights",
+                                                          "daze",
+                                                          "detect_magic",
+                                                          "detect_poison",
+                                                          "disrupt_undead",
+                                                          "flare",
+                                                          "ghost_sound",
+                                                          "light",
+                                                          "mage_hand",
+                                                          "mending",
+                                                          "message",
+                                                          "open_close",
+                                                          "prestidigitation",
+                                                          "ray_of_frost",
+                                                          "read_magic",
+                                                          "resistance",
+                                                          "touch_of_fatigue",
+                                                          "alarm",
+                                                          "animate_rope",
+                                                          "burning_hands",
+                                                          "cause_fear",
+                                                          "charm_person",
+                                                          "chill_touch",
+                                                          "color_spray",
+                                                          "comprehend_languages",
+                                                          "detect_secret_doors",
+                                                          "detect_undead",
+                                                          "disguise_self",
+                                                          "endure_elements",
+                                                          "enlarge_person",
+                                                          "erase",
+                                                          "expeditious_retreat",
+                                                          "feather_fall",
+                                                          "floating_disk",
+                                                          "grease",
+                                                          "hold_portal",
+                                                          "hypnotism",
+                                                          "identify",
+                                                          "jump",
+                                                          "mage_armor",
+                                                          "magic_aura",
+                                                          "magic_missile",
+                                                          "magic_weapon",
+                                                          "mount",
+                                                          "obscuring_mist",
+                                                          "protection_from_chaos",
+                                                          "protection_from_evil",
+                                                          "protection_from_good",
+                                                          "protection_from_law",
+                                                          "ray_of_enfeeblement",
+                                                          "reduce_person",
+                                                          "shield",
+                                                          "shocking_grasp",
+                                                          "silent_image",
+                                                          "sleep",
+                                                          "summon_monster_i",
+                                                          "true_strike",
+                                                          "unseen_servant",
+                                                          "ventriloquism",
+                                                          "acid_arrow",
+                                                          "alter_self",
+                                                          "arcane_lock",
+                                                          "bears_endurance",
+                                                          "blindness_deafness",
+                                                          "blur",
+                                                          "bulls_strength",
+                                                          "cats_grace",
+                                                          "command_undead",
+                                                          "continual_flame",
+                                                          "darkness",
+                                                          "darkvision",
+                                                          "daze_monster",
+                                                          "detect_thoughts",
+                                                          "eagles_splendor",
+                                                          "false_life",
+                                                          "flaming_sphere",
+                                                          "fog_cloud",
+                                                          "foxs_cunning",
+                                                          "ghoul_touch",
+                                                          "glitterdust",
+                                                          "gust_of_wind",
+                                                          "hideous_laughter",
+                                                          "hypnotic_pattern",
+                                                          "invisibility",
+                                                          "knock",
+                                                          "levitate",
+                                                          "locate_object",
+                                                          "magic_mouth",
+                                                          "make_whole",
+                                                          "minor_image",
+                                                          "mirror_image",
+                                                          "misdirection",
+                                                          "obscure_object",
+                                                          "owls_wisdom",
+                                                          "phantom_trap",
+                                                          "protection_from_arrows",
+                                                          "pyrotechnics",
+                                                          "resist_energy",
+                                                          "rope_trick",
+                                                          "scare",
+                                                          "scorching_ray",
+                                                          "see_invisibility",
+                                                          "shatter",
+                                                          "spectral_hand",
+                                                          "spider_climb",
+                                                          "summon_monster_ii",
+                                                          "summon_swarm",
+                                                          "touch_of_idiocy",
+                                                          "web",
+                                                          "whispering_wind",
+                                                          "arcane_sight",
+                                                          "beast_shape_i",
+                                                          "blink",
+                                                          "clairaudience_clairvoyance",
+                                                          "daylight",
+                                                          "deep_slumber",
+                                                          "dispel_magic",
+                                                          "displacement",
+                                                          "explosive_runes",
+                                                          "fireball",
+                                                          "flame_arrow",
+                                                          "fly",
+                                                          "gaseous_form",
+                                                          "gentle_repose",
+                                                          "halt_undead",
+                                                          "haste",
+                                                          "heroism",
+                                                          "hold_person",
+                                                          "illusory_script",
+                                                          "invisibility_sphere",
+                                                          "keen_edge",
+                                                          "lightning_bolt",
+                                                          "magic_circle_against_chaos",
+                                                          "magic_circle_against_evil",
+                                                          "magic_circle_against_good",
+                                                          "magic_circle_against_law",
+                                                          "magic_weapon_greater",
+                                                          "major_image",
+                                                          "nondetection",
+                                                          "phantom_steed",
+                                                          "protection_from_energy",
+                                                          "rage",
+                                                          "ray_of_exhaustion",
+                                                          "secret_page",
+                                                          "sepia_snake_sigil",
+                                                          "shrink_item",
+                                                          "sleet_storm",
+                                                          "slow",
+                                                          "stinking_cloud",
+                                                          "suggestion",
+                                                          "summon_monster_iii",
+                                                          "tiny_hut",
+                                                          "tongues",
+                                                          "vampiric_touch",
+                                                          "water_breathing",
+                                                          "wind_wall",
+                                                          "animate_dead",
+                                                          "arcane_eye",
+                                                          "beast_shape_ii",
+                                                          "bestow_curse",
+                                                          "black_tentacles",
+                                                          "charm_monster",
+                                                          "confusion",
+                                                          "contagion",
+                                                          "crushing_despair",
+                                                          "detect_scrying",
+                                                          "dimension_door",
+                                                          "dimensional_anchor",
+                                                          "elemental_body_i",
+                                                          "enervation",
+                                                          "enlarge_person_mass",
+                                                          "fear",
+                                                          "fire_shield",
+                                                          "fire_trap",
+                                                          "geas_lesser",
+                                                          "globe_of_invulnerability_lesser",
+                                                          "hallucinatory_terrain",
+                                                          "ice_storm",
+                                                          "illusory_wall",
+                                                          "invisibility_greater",
+                                                          "locate_creature",
+                                                          "minor_creation",
+                                                          "mnemonic_enhancer",
+                                                          "phantasmal_killer",
+                                                          "rainbow_pattern",
+                                                          "reduce_person_mass",
+                                                          "remove_curse",
+                                                          "resilient_sphere",
+                                                          "scrying",
+                                                          "secure_shelter",
+                                                          "shadow_conjuration",
+                                                          "shout",
+                                                          "solid_fog",
+                                                          "stone_shape",
+                                                          "stoneskin",
+                                                          "summon_monster_iv",
+                                                          "wall_of_fire",
+                                                          "wall_of_ice",
+                                                          "animal_growth",
+                                                          "baleful_polymorph",
+                                                          "beast_shape_iii",
+                                                          "blight",
+                                                          "break_enchantment",
+                                                          "cloudkill",
+                                                          "cone_of_cold",
+                                                          "contact_other_plane",
+                                                          "dismissal",
+                                                          "dominate_person",
+                                                          "dream",
+                                                          "elemental_body_ii",
+                                                          "fabricate",
+                                                          "false_vision",
+                                                          "feeblemind",
+                                                          "hold_monster",
+                                                          "interposing_hand",
+                                                          "mages_faithful_hound",
+                                                          "mages_private_sanctum",
+                                                          "magic_jar",
+                                                          "major_creation",
+                                                          "mind_fog",
+                                                          "mirage_arcana",
+                                                          "nightmare",
+                                                          "overland_flight",
+                                                          "passwall",
+                                                          "permanency",
+                                                          "persistent_image",
+                                                          "planar_binding_lesser",
+                                                          "plant_shape_i",
+                                                          "polymorph",
+                                                          "prying_eyes",
+                                                          "secret_chest",
+                                                          "seeming",
+                                                          "sending",
+                                                          "shadow_evocation",
+                                                          "summon_monster_v",
+                                                          "symbol_of_pain",
+                                                          "symbol_of_sleep",
+                                                          "telekinesis",
+                                                          "telepathic_bond",
+                                                          "teleport",
+                                                          "transmute_mud_to_rock",
+                                                          "transmute_rock_to_mud",
+                                                          "wall_of_force",
+                                                          "wall_of_stone",
+                                                          "waves_of_fatigue",
+                                                          "acid_fog",
+                                                          "analyze_dweomer",
+                                                          "antimagic_field",
+                                                          "bears_endurance_mass",
+                                                          "beast_shape_iv",
+                                                          "bulls_strength_mass",
+                                                          "cats_grace_mass",
+                                                          "chain_lightning",
+                                                          "circle_of_death",
+                                                          "contingency",
+                                                          "control_water",
+                                                          "create_undead",
+                                                          "disintegrate",
+                                                          "dispel_magic_greater",
+                                                          "eagles_splendor_mass",
+                                                          "elemental_body_iii",
+                                                          "eyebite",
+                                                          "flesh_to_stone",
+                                                          "forceful_hand",
+                                                          "form_of_the_dragon_i",
+                                                          "foxs_cunning_mass",
+                                                          "freezing_sphere",
+                                                          "geas_quest",
+                                                          "globe_of_invulnerability",
+                                                          "guards_and_wards",
+                                                          "heroism_greater",
+                                                          "legend_lore",
+                                                          "mages_lucubration",
+                                                          "mislead",
+                                                          "move_earth",
+                                                          "permanent_image",
+                                                          "planar_binding",
+                                                          "plant_shape_ii",
+                                                          "programmed_image",
+                                                          "repulsion",
+                                                          "shadow_walk",
+                                                          "stone_to_flesh",
+                                                          "suggestion_mass",
+                                                          "summon_monster_vi",
+                                                          "symbol_of_fear",
+                                                          "symbol_of_persuasion",
+                                                          "transformation",
+                                                          "true_seeing",
+                                                          "undeath_to_death",
+                                                          "veil",
+                                                          "wall_of_iron",
+                                                          "arcane_sight_greater",
+                                                          "banishment",
+                                                          "control_undead",
+                                                          "control_weather",
+                                                          "delayed_blast_fireball",
+                                                          "elemental_body_iv",
+                                                          "ethereal_jaunt",
+                                                          "finger_of_death",
+                                                          "forcecage",
+                                                          "form_of_the_dragon_ii",
+                                                          "giant_form_i",
+                                                          "grasping_hand",
+                                                          "hold_person_mass",
+                                                          "insanity",
+                                                          "instant_summons",
+                                                          "invisibility_mass",
+                                                          "limited_wish",
+                                                          "mages_magnificent_mansion",
+                                                          "mages_sword",
+                                                          "phase_door",
+                                                          "plane_shift",
+                                                          "plant_shape_iii",
+                                                          "polymorph_greater",
+                                                          "power_word_blind",
+                                                          "prismatic_spray",
+                                                          "project_image",
+                                                          "reverse_gravity",
+                                                          "scrying_greater",
+                                                          "sequester",
+                                                          "shadow_conjuration_greater",
+                                                          "simulacrum",
+                                                          "spell_turning",
+                                                          "statue",
+                                                          "summon_monster_vii",
+                                                          "symbol_of_stunning",
+                                                          "symbol_of_weakness",
+                                                          "teleport_object",
+                                                          "teleport_greater",
+                                                          "vision",
+                                                          "waves_of_exhaustion",
+                                                          "antipathy",
+                                                          "binding",
+                                                          "charm_monster_mass",
+                                                          "clenched_fist",
+                                                          "clone",
+                                                          "create_greater_undead",
+                                                          "demand",
+                                                          "dimensional_lock",
+                                                          "discern_location",
+                                                          "form_of_the_dragon_iii",
+                                                          "giant_form_ii",
+                                                          "horrid_wilting",
+                                                          "incendiary_cloud",
+                                                          "iron_body",
+                                                          "irresistible_dance",
+                                                          "maze",
+                                                          "mind_blank",
+                                                          "moment_of_prescience",
+                                                          "planar_binding_greater",
+                                                          "polar_ray",
+                                                          "polymorph_any_object",
+                                                          "power_word_stun",
+                                                          "prismatic_wall",
+                                                          "protection_from_spells",
+                                                          "prying_eyes_greater",
+                                                          "scintillating_pattern",
+                                                          "screen",
+                                                          "shadow_evocation_greater",
+                                                          "shout_greater",
+                                                          "summon_monster_viii",
+                                                          "sunburst",
+                                                          "symbol_of_death",
+                                                          "symbol_of_insanity",
+                                                          "sympathy",
+                                                          "telekinetic_sphere",
+                                                          "temporal_stasis",
+                                                          "trap_the_soul",
+                                                          "astral_projection",
+                                                          "crushing_hand",
+                                                          "dominate_monster",
+                                                          "energy_drain",
+                                                          "etherealness",
+                                                          "foresight",
+                                                          "freedom",
+                                                          "gate",
+                                                          "hold_monster_mass",
+                                                          "imprisonment",
+                                                          "mages_disjunction",
+                                                          "meteor_swarm",
+                                                          "power_word_kill",
+                                                          "prismatic_sphere",
+                                                          "refuge",
+                                                          "shades",
+                                                          "shapechange",
+                                                          "soul_bind",
+                                                          "summon_monster_ix",
+                                                          "teleportation_circle",
+                                                          "time_stop",
+                                                          "wail_of_the_banshee",
+                                                          "weird",
+                                                          "wish"
+                                                      ],
+                                        "preparedSpells":  [
+                                                               {
+                                                                   "id":  "testmage-l0-0",
+                                                                   "spellId":  "detect_magic"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l0-1",
+                                                                   "spellId":  "light"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l0-2",
+                                                                   "spellId":  "mage_hand"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l0-3",
+                                                                   "spellId":  "prestidigitation"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l1-0",
+                                                                   "spellId":  "magic_missile"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l1-1",
+                                                                   "spellId":  "mage_armor"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l1-2",
+                                                                   "spellId":  "shield"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l1-3",
+                                                                   "spellId":  "grease"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l1-4",
+                                                                   "spellId":  "feather_fall"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l1-5",
+                                                                   "spellId":  "identify"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l2-0",
+                                                                   "spellId":  "acid_arrow"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l2-1",
+                                                                   "spellId":  "mirror_image"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l2-2",
+                                                                   "spellId":  "invisibility"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l2-3",
+                                                                   "spellId":  "glitterdust"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l2-4",
+                                                                   "spellId":  "scorching_ray"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l2-5",
+                                                                   "spellId":  "resist_energy"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l3-0",
+                                                                   "spellId":  "fireball"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l3-1",
+                                                                   "spellId":  "haste"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l3-2",
+                                                                   "spellId":  "fly"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l3-3",
+                                                                   "spellId":  "dispel_magic"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l3-4",
+                                                                   "spellId":  "lightning_bolt"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l3-5",
+                                                                   "spellId":  "slow"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l4-0",
+                                                                   "spellId":  "dimension_door"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l4-1",
+                                                                   "spellId":  "stoneskin"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l4-2",
+                                                                   "spellId":  "invisibility_greater"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l4-3",
+                                                                   "spellId":  "black_tentacles"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l4-4",
+                                                                   "spellId":  "ice_storm"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l5-0",
+                                                                   "spellId":  "teleport"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l5-1",
+                                                                   "spellId":  "cone_of_cold"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l5-2",
+                                                                   "spellId":  "wall_of_force"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l5-3",
+                                                                   "spellId":  "dominate_person"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l5-4",
+                                                                   "spellId":  "overland_flight"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l6-0",
+                                                                   "spellId":  "disintegrate"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l6-1",
+                                                                   "spellId":  "dispel_magic_greater"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l6-2",
+                                                                   "spellId":  "chain_lightning"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l6-3",
+                                                                   "spellId":  "true_seeing"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l6-4",
+                                                                   "spellId":  "contingency"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l7-0",
+                                                                   "spellId":  "teleport_greater"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l7-1",
+                                                                   "spellId":  "delayed_blast_fireball"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l7-2",
+                                                                   "spellId":  "finger_of_death"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l7-3",
+                                                                   "spellId":  "plane_shift"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l7-4",
+                                                                   "spellId":  "prismatic_spray"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l8-0",
+                                                                   "spellId":  "maze"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l8-1",
+                                                                   "spellId":  "mind_blank"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l8-2",
+                                                                   "spellId":  "horrid_wilting"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l8-3",
+                                                                   "spellId":  "moment_of_prescience"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l9-0",
+                                                                   "spellId":  "time_stop"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l9-1",
+                                                                   "spellId":  "wish"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l9-2",
+                                                                   "spellId":  "meteor_swarm"
+                                                               },
+                                                               {
+                                                                   "id":  "testmage-l9-3",
+                                                                   "spellId":  "shapechange"
+                                                               }
+                                                           ]
+                                    }
+                     },
+    "equipment":  [
+                      {
+                          "itemId":  "quarterstaff",
+                          "quantity":  1,
+                          "equipped":  true,
+                          "handSlot":  "BOTH",
+                          "customMagicName":  "+3 Spell-Storing Quarterstaff",
+                          "enhancementBonus":  3
+                      },
+                      {
+                          "itemId":  "dagger",
+                          "quantity":  1,
+                          "equipped":  true,
+                          "handSlot":  "MAIN",
+                          "customMagicName":  "+2 Returning Dagger",
+                          "enhancementBonus":  2
+                      },
+                      {
+                          "itemId":  "crossbow_light",
+                          "quantity":  1,
+                          "equipped":  true,
+                          "handSlot":  "BOTH",
+                          "customMagicName":  "+1 Light Crossbow",
+                          "enhancementBonus":  1
+                      },
+                      {
+                          "itemId":  "sling",
+                          "quantity":  1,
+                          "equipped":  true,
+                          "handSlot":  "MAIN"
+                      },
+                      {
+                          "itemId":  "gauntlet",
+                          "quantity":  1,
+                          "equipped":  true,
+                          "handSlot":  "MAIN"
+                      },
+                      {
+                          "magicItemId":  "headband_of_vast_intelligence",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "belt_of_incredible_dexterity",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "robe_of_the_archmagi",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "cloak_of_resistance",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "ring_of_protection",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "amulet_of_natural_armor",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "bracers_of_armor",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "staff_of_power",
+                          "equipped":  true,
+                          "activation":  "Spell trigger",
+                          "chargesRemaining":  37,
+                          "chargesMaximum":  50
+                      },
+                      {
+                          "magicItemId":  "pearl_of_power",
+                          "equipped":  true,
+                          "activation":  "Command",
+                          "chargesRemaining":  1,
+                          "chargesMaximum":  1
+                      },
+                      {
+                          "magicItemId":  "handy_haversack",
+                          "equipped":  true
+                      },
+                      {
+                          "magicItemId":  "bag_of_holding",
+                          "equipped":  false
+                      },
+                      {
+                          "magicItemId":  "portable_hole",
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "backpack",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "spellbook_blank",
+                          "quantity":  4,
+                          "equipped":  false,
+                          "customMagicName":  "Master Spellbooks"
+                      },
+                      {
+                          "itemId":  "spell_component_pouch",
+                          "quantity":  2,
+                          "equipped":  true
+                      },
+                      {
+                          "itemId":  "bolts_crossbow_10",
+                          "quantity":  5,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "ink_vial",
+                          "quantity":  6,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "inkpen",
+                          "quantity":  2,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "parchment",
+                          "quantity":  50,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "paper",
+                          "quantity":  50,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "pouch_belt",
+                          "quantity":  4,
+                          "equipped":  false,
+                          "customMagicName":  "Scroll Cases"
+                      },
+                      {
+                          "itemId":  "hourglass",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "magnifying_glass",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "spyglass",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "mirror_small_steel",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "rope_silk",
+                          "quantity":  2,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "grappling_hook",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "bedroll",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "blanket_winter",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "rations_trail",
+                          "quantity":  10,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "waterskin",
+                          "quantity":  2,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "flint_and_steel",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "lantern_hooded",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "oil_flask",
+                          "quantity":  6,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "acid_flask",
+                          "quantity":  4,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "alchemists_fire",
+                          "quantity":  4,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "antitoxin",
+                          "quantity":  4,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "tanglefoot_bag",
+                          "quantity":  2,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "thunderstone",
+                          "quantity":  4,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "smokestick",
+                          "quantity":  4,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "sunrod",
+                          "quantity":  6,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "candle",
+                          "quantity":  12,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "sealing_wax",
+                          "quantity":  2,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "signet_ring",
+                          "quantity":  1,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "scholars_outfit",
+                          "quantity":  2,
+                          "equipped":  false
+                      },
+                      {
+                          "itemId":  "travelers_outfit",
+                          "quantity":  1,
+                          "equipped":  false
+                      }
+                  ],
+    "currency":  {
+                     "copper":  83,
+                     "silver":  417,
+                     "gold":  12840,
+                     "platinum":  875
+                 },
+    "storedCurrency":  {
+                           "bank":  {
+                                        "copper":  0,
+                                        "silver":  0,
+                                        "gold":  250000,
+                                        "platinum":  5000
+                                    },
+                           "bag_of_holding":  {
+                                                  "copper":  0,
+                                                  "silver":  1200,
+                                                  "gold":  35000,
+                                                  "platinum":  250
+                                              },
+                           "portable_hole":  {
+                                                 "copper":  0,
+                                                 "silver":  0,
+                                                 "gold":  100000,
+                                                 "platinum":  1000
+                                             }
+                       },
+    "hitPointAdjustment":  80,
+    "favoriteActionIds":  [
+                              "save:will",
+                              "skill:spellcraft",
+                              "skill:knowledge_arcana",
+                              "maneuver:cmd"
+                          ],
+    "favoriteSpellIds":  [
+                             "magic_missile",
+                             "fireball",
+                             "dispel_magic_greater",
+                             "teleport_greater",
+                             "time_stop"
+                         ]
+}

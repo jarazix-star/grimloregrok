@@ -1,0 +1,44 @@
+package com.grimlore.app.content
+
+import com.grimlore.app.model.FeatDef
+import com.grimlore.app.model.FeatType
+
+/** Mythic Character Codex Chapter 3 "Mythic Feats" - the F section (p. 163-169). See
+ * MythicCodexFeatsAB.kt for the file-level discipline note. */
+object MythicCodexFeatsF {
+    private fun mythic(id: String, name: String, benefit: String) = FeatDef(
+        id = "mythic_codex_feat_$id",
+        name = "$name (Mythic)",
+        types = setOf(FeatType.MYTHIC),
+        benefit = benefit,
+    )
+
+    val all = listOf(
+        mythic("false_trail", "False Trail", "Requires False Trail. Add half your tier to the Perception/Survival DC it grants. Create false trails in half the time. A pursuer who sees through a false trail must succeed another Perception/Survival check (also +half your tier) to find your true trail's divergence point, or lose it for good."),
+        mythic("favored_enemy_spellcasting", "Favored Enemy Spellcasting", "Requires Favored Enemy Spellcasting. Your spell DCs against your chosen enemy increase by 1, +1 more per 3 tiers. If that type is also a favored enemy via the class feature, add that same favored-enemy bonus to spell DCs against it too."),
+        mythic("fear_eater", "Fear Eater", "Requires Fear Eater. Transferring a fear effect to yourself grants temporary hit points equal to your tier. Each time, expend one use of mythic power to still get your normal defenses (save/SR/etc.) against it, with a bonus equal to half your tier on that save."),
+        mythic("fearsome_spell", "Fearsome Spell", "Requires Fearsome Spell. Add your tier to the shaken duration on a failed save. Non-mythic creatures with HD at or under the spell's level are frightened for 1 round then shaken on a failure, or shaken for 1 round even on a success."),
+        mythic("feign_curse", "Feign Curse", "Requires Feign Curse. Usable as a swift action, or an immediate action if about to be killed/knocked out/helpless. Spending a standard action instead adds your tier to the Bluff check; a surge used on that check can be rolled twice, keeping the better."),
+        mythic("fencing_grace", "Fencing Grace", "Requires Fencing Grace. Works with any light or one-handed piercing weapon; wielding a rapier one-handed (sized for you) keeps its benefit even two-weapon fighting, flurrying, or with your other h and full. Add half your tier (min 1) to its CMD-against-disarm bonus for the rapier. A mythic surge on a disarm/reposition/steal/sunder maneuver while wielding a rapier one-handed can be rolled twice, keeping the better."),
+        mythic("fey_insight", "Fey Insight", "Requires Fey Insight. Its Bluff/Diplomacy/Sense Motive bonus with fey increases by half your tier (min 1, rounded down). Spells affecting only fey creatures get +1 DC. Expend one use of mythic power to cast charm fey as a spell-like ability (DC 10 + tier + Charisma modifier)."),
+        mythic("fey_performance", "Fey Performance", "Requires Fey Performance. Enhancing a performance with it adds +1 to the effect's save DC, +4 on Perform checks during it, and +1 to any morale bonus it grants. You can also use it in areas with no animal/plant life."),
+        mythic("fey_spell_lore", "Fey Spell Lore", "Requires Fey Spell Lore. You learn the mythic versions of all spells this feat adds to your list, and prepare them as if under Piercing Spell."),
+        mythic("fey_spell_versatility", "Fey Spell Versatility", "Requires Fey Spell Versatility. You automatically learn the mythic versions of spells gained from it. When preparing spells, expend uses of mythic power equal to a spell's level to swap a spell learned via this feat for a different qualifying one of the same level (losing access to the old one, gaining its mythic version too); a willing fey ally present lets you make that same swap for free if trading for a bard/sorcerer-wizard/witch spell it knows."),
+        mythic("fey_guarded", "Fey-Guarded", "Requires Fey-Guarded. Its bonus against fey enchantment/illusion effects increases to +4. Before a save against any fey-sourced effect, expend one use of mythic power to roll twice and keep the better result."),
+        mythic("fleeting_spell", "Fleeting Spell", "Requires Fleeting Spell. Dismiss a fleeting spell as a free action instead of swift, without losing its normal duration; you can even make a 1-round-duration spell fleeting. Add your tier to the DC to detect/identify its lingering aura. A mythic fleeting spell resists non-mythic dispelling with a caster level check at -4 DC, but can't be dispelled without one at all by a mythic effect."),
+        mythic("flexible_hex", "Flexible Hex", "Requires Flexible Hex. Change your wandering hex up to twice daily (as a swift action) instead of once."),
+        mythic("flexible_wizardry", "Flexible Wizardry", "Requires Flexible Wizardry. Partially prepare three spells per slot instead of two."),
+        mythic("flinging_charge", "Flinging Charge", "Requires Flinging Charge. You can put its -5 penalty on the ranged attack instead of the melee one (chosen before the ranged roll). A successful ranged hit denies the target's Dexterity bonus against your following melee charge attack. Up to 3/day, confirming a critical hit on a charge's ranged attack regains a temporary use of mythic power (lost if unused by your next turn's end)."),
+        mythic("focused_inspiration", "Focused Inspiration", "Requires Focused Inspiration. Choose two more skills (beyond the non-mythic feat's two) that gain the same inspiration benefits."),
+        mythic("focused_phantom", "Focused Phantom", "Requires Focused Phantom. Your phantom's concentration bonus increases by half your tier (min 1). Failing a concentration check with your phantom adjacent, expend one use of mythic power as a free action to reroll it (+ your surge die, must accept the new result); your phantom then merges into your consciousness."),
+        mythic("foebane_magic", "Foebane Magic", "Requires Foebane Magic. Your favored enemies' save penalty against your spells increases to -2. Also add your favored enemy bonus to caster level checks (including overcoming SR) against them."),
+        mythic("fool_magic", "Fool Magic", "Requires Fool Magic. Add twice your tier on Disguise/UMD checks to fake a different race/alignment for activating items or dodging alignment-based effects. Expend one use of mythic power when using Disguise to hide your true alignment from detection (a caster must beat your Disguise result -10 on a caster level check to see through it); expend two uses to also let alignment-dependent effects treat you as whichever of your true or disguised alignment benefits you more, under the same detection-check condition."),
+        mythic("force_dash", "Force Dash", "Requires Force Dash. Add half your tier to the sacrificed spell's level for determining the speed bonus gained."),
+        mythic("formula_recollection", "Formula Recollection", "Requires Formula Recollection. Add half your tier to its daily uses. Once daily, transcribe a personal/touch-range spell identified from another class's list into your formula book (counting against your daily uses)."),
+        mythic("fox_insight", "Fox Insight", "Requires Fox Insight. Using Fox Style, add your Intelligence modifier (alongside Wisdom) to Sense Motive against feints and to your demoralize DC, replacing the flat +4 for 19+ Intelligence. As a swift action, expend one use of mythic power to raise the DC to demoralize/feint you by your tier."),
+        mythic("fox_style", "Fox Style", "Requires Fox Style. Using Fox Style, add your Intelligence modifier (alongside Charisma) to Bluff checks to feint or create a diversion to hide, replacing the flat +4 for 19+ Intelligence. As a swift action, expend one use of mythic power for your tier as a 1-minute bonus on those same Bluff checks."),
+        mythic("fox_trickery", "Fox Trickery", "Requires Fox Style. Using Fox Style, use your Hit Dice instead of BAB for dirty trick CMB, and either Strength or Intelligence modifier (your choice) for it; if the unused score is 19+, gain +4 on dirty trick maneuvers instead of the usual bonus."),
+        mythic("frightful_shape", "Frightful Shape", "Requires Frightful Shape. Its range extends to 60 feet (from 30). Non-mythic creatures failing their save are shaken regardless of HD, or frightened if they have 4+ HD but fewer than yours. As a swift action, expend one use of mythic power to force a new save from everyone in range, bypassing recent-success immunity."),
+        mythic("furious_spell", "Furious Spell", "Requires Furious Spell. Add three times the spell's level to its hit point damage, and half your tier on concentration checks to cast it while raging. Creatures failing their save also take -2 on saves against emotion-descriptor spells (excluding fear) for rounds equal to the spell's level (-4 against rage/hatred/compel-attack effects)."),
+    )
+}

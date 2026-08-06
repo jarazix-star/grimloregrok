@@ -1,0 +1,1171 @@
+{
+    "sourceFiles":  {
+                        "Codex_Godly_Powers_Catalog.user":  "586701F4A7EDA6535D86677B03497DD566640365324D0ED808F4E149C7B29456",
+                        "Codex_Fatal_Flaw_Catalog.user":  "123EBDFA8B97850812AD5C47AD4337C6D49CCF9A393646DD8BAB92B0E33696F8"
+                    },
+    "godlyPowers":  [
+                        {
+                            "id":  "mCdxS1Str",
+                            "name":  "Stats 1: Strength",
+                            "summary":  "+4 Strength",
+                            "description":  "Gain +4 Strength. Select this only when Strength is one of the favored statistics granted by the chosen ancestor. Hero Lab automation: adds +4 Strength.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS1Dex",
+                            "name":  "Stats 1: Dexterity",
+                            "summary":  "+4 Dexterity",
+                            "description":  "Gain +4 Dexterity. Select this only when Dexterity is one of the favored statistics granted by the chosen ancestor. Hero Lab automation: adds +4 Dexterity.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS1Con",
+                            "name":  "Stats 1: Constitution",
+                            "summary":  "+4 Constitution",
+                            "description":  "Gain +4 Constitution. Select this only when Constitution is one of the favored statistics granted by the chosen ancestor. Hero Lab automation: adds +4 Constitution.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS1Int",
+                            "name":  "Stats 1: Intelligence",
+                            "summary":  "+4 Intelligence",
+                            "description":  "Gain +4 Intelligence. Select this only when Intelligence is one of the favored statistics granted by the chosen ancestor. Hero Lab automation: adds +4 Intelligence.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS1Wis",
+                            "name":  "Stats 1: Wisdom",
+                            "summary":  "+4 Wisdom",
+                            "description":  "Gain +4 Wisdom. Select this only when Wisdom is one of the favored statistics granted by the chosen ancestor. Hero Lab automation: adds +4 Wisdom.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS1Cha",
+                            "name":  "Stats 1: Charisma",
+                            "summary":  "+4 Charisma",
+                            "description":  "Gain +4 Charisma. Fey ancestry uses Charisma. Other bloodlines may select this when Charisma is an ancestor-approved favored statistic. Hero Lab automation: adds +4 Charisma.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Str",
+                            "name":  "Stats 2: Strength",
+                            "summary":  "Second favored stat: +4 Strength",
+                            "description":  "Gain +4 Strength as the second favored statistic. It must be different from the statistic selected for Stats 1. Hero Lab automation: adds +4 Strength.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Dex",
+                            "name":  "Stats 2: Dexterity",
+                            "summary":  "Second favored stat: +4 Dexterity",
+                            "description":  "Gain +4 Dexterity as the second favored statistic. It must be different from the statistic selected for Stats 1. Hero Lab automation: adds +4 Dexterity.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Con",
+                            "name":  "Stats 2: Constitution",
+                            "summary":  "Second favored stat: +4 Constitution",
+                            "description":  "Gain +4 Constitution as the second favored statistic. It must be different from the statistic selected for Stats 1. Hero Lab automation: adds +4 Constitution.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Int",
+                            "name":  "Stats 2: Intelligence",
+                            "summary":  "Second favored stat: +4 Intelligence",
+                            "description":  "Gain +4 Intelligence as the second favored statistic. It must be different from the statistic selected for Stats 1. Hero Lab automation: adds +4 Intelligence.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Wis",
+                            "name":  "Stats 2: Wisdom",
+                            "summary":  "Second favored stat: +4 Wisdom",
+                            "description":  "Gain +4 Wisdom as the second favored statistic. It must be different from the statistic selected for Stats 1. Hero Lab automation: adds +4 Wisdom.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Cha",
+                            "name":  "Stats 2: Charisma",
+                            "summary":  "Second favored stat: +4 Charisma",
+                            "description":  "Gain +4 Charisma as the second favored statistic. Fey ancestry may take this as its second +4 Charisma power. Hero Lab automation: adds +4 Charisma.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxS2Maj",
+                            "name":  "Stats 2: STR (Major God)",
+                            "summary":  "Major God: +2 primary, +4 Strength",
+                            "description":  "Major God only: gain +4 Strength as the secondary favored statistic and add +2 to the statistic selected for Stats 1. Strength should be different from the Stats 1 statistic. Hero Lab automation: applies both bonuses.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxMjDex",
+                            "name":  "Stats 2: DEX (Major God)",
+                            "summary":  "Major God: +2 primary, +4 Dexterity",
+                            "description":  "Major God only: gain +4 Dexterity as the secondary favored statistic and add +2 to the statistic selected for Stats 1. Dexterity should be different from the Stats 1 statistic. Hero Lab automation: applies both bonuses.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxMjCon",
+                            "name":  "Stats 2: CON (Major God)",
+                            "summary":  "Major God: +2 primary, +4 Constitution",
+                            "description":  "Major God only: gain +4 Constitution as the secondary favored statistic and add +2 to the statistic selected for Stats 1. Constitution should be different from the Stats 1 statistic. Hero Lab automation: applies both bonuses.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxMjInt",
+                            "name":  "Stats 2: INT (Major God)",
+                            "summary":  "Major God: +2 primary, +4 Intelligence",
+                            "description":  "Major God only: gain +4 Intelligence as the secondary favored statistic and add +2 to the statistic selected for Stats 1. Intelligence should be different from the Stats 1 statistic. Hero Lab automation: applies both bonuses.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxMjWis",
+                            "name":  "Stats 2: WIS (Major God)",
+                            "summary":  "Major God: +2 primary, +4 Wisdom",
+                            "description":  "Major God only: gain +4 Wisdom as the secondary favored statistic and add +2 to the statistic selected for Stats 1. Wisdom should be different from the Stats 1 statistic. Hero Lab automation: applies both bonuses.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxMjCha",
+                            "name":  "Stats 2: CHA (Major God)",
+                            "summary":  "Major God: +2 primary, +4 Charisma",
+                            "description":  "Major God only: gain +4 Charisma as the secondary favored statistic and add +2 to the statistic selected for Stats 1. Charisma should be different from the Stats 1 statistic. Hero Lab automation: applies both bonuses.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxSLALes",
+                            "name":  "Lesser Spell-Like Ability",
+                            "summary":  "Ancestor-domain spell 2/day, max 3rd",
+                            "description":  "Gain a spell related to the ancestor\u0027s domain twice per day; maximum spell level 3. Select the actual spell with the GM and record it in the portfolio notes.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxSLAGtr",
+                            "name":  "Greater Spell-Like Ability",
+                            "summary":  "Upgrade Lesser; new spell 2/day, max 6th",
+                            "description":  "Gain one additional daily use of the Lesser Spell-Like Ability and a second ancestor-domain spell twice per day; maximum spell level 6.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxSLAMas",
+                            "name":  "Master Spell-Like Ability",
+                            "summary":  "Upgrade Lesser/Greater; new spell 2/day, max 9th",
+                            "description":  "Gain one additional daily use of the Lesser and Greater spells and a third ancestor-domain spell twice per day; maximum spell level 9.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxSpAbil",
+                            "name":  "Special Ability",
+                            "summary":  "GM-negotiated domain ability",
+                            "description":  "Gain a special ability related to the ancestor\u0027s domains. This power may be taken multiple times; each instance is negotiated with the GM. Use Custom Godly Power when a unique canonical name is needed.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxWings",
+                            "name":  "Dragon/Outsider: Wings",
+                            "summary":  "Fly 30 ft. (poor)",
+                            "description":  "Gain a fly speed of 30 feet with poor maneuverability. Hero Lab automation: adds a natural 30-foot fly speed with poor maneuverability.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxClaws",
+                            "name":  "Dragon/Evil Outsider: Claws",
+                            "summary":  "Temporary bloodline claws, 1 minute/level",
+                            "description":  "Gain claws as the appropriate sorcerer bloodline ability for 1 minute per character level. This selection records the power; activate and resolve the temporary natural attacks manually.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxNatArm",
+                            "name":  "Dragon/Outsider: Natural Armor",
+                            "summary":  "Natural armor +1, +1/5 levels",
+                            "description":  "Gain +1 natural armor, plus another +1 for every 5 character levels. Hero Lab automation: applies the full level-scaled natural armor bonus.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxRstAcd",
+                            "name":  "Dragon/Outsider Resistance: Acid",
+                            "summary":  "Acid resistance 5, +5/5 levels",
+                            "description":  "Gain acid resistance 5, increasing by 5 for every 5 character levels. Dragon ancestry must match its breath element. Hero Lab automation: applies the level-scaled acid resistance.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxRstCld",
+                            "name":  "Dragon/Outsider Resistance: Cold",
+                            "summary":  "Cold resistance 5, +5/5 levels",
+                            "description":  "Gain cold resistance 5, increasing by 5 for every 5 character levels. Dragon ancestry must match its breath element. Hero Lab automation: applies the level-scaled cold resistance.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxRstElc",
+                            "name":  "Dragon/Outsider Resistance: Electricity",
+                            "summary":  "Electricity resistance 5, +5/5 levels",
+                            "description":  "Gain electricity resistance 5, increasing by 5 for every 5 character levels. Dragon ancestry must match its breath element. Hero Lab automation: applies the level-scaled electricity resistance.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxRstFir",
+                            "name":  "Dragon/Outsider Resistance: Fire",
+                            "summary":  "Fire resistance 5, +5/5 levels",
+                            "description":  "Gain fire resistance 5, increasing by 5 for every 5 character levels. Dragon ancestry must match its breath element. Hero Lab automation: applies the level-scaled fire resistance.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxRst2",
+                            "name":  "Dragon/Outsider: Resistance 2",
+                            "summary":  "DR/epic equal to character level",
+                            "description":  "Gain damage reduction/epic equal to character level. Requires a Resistance power. This catalog records the selection; apply the campaign DR manually.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxORst3",
+                            "name":  "Outsider: Resistance 3",
+                            "summary":  "One immunity; resistance 30 to two others",
+                            "description":  "Become immune to the element selected for Resistance and gain resistance 30 to two other elements. Requires Resistance 2. Record the two secondary elements in portfolio notes.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxDRst3",
+                            "name":  "Dragon: Resistance 3",
+                            "summary":  "Paralysis/element immunity; SR 10 + level",
+                            "description":  "Gain immunity to paralysis, immunity to the breath-weapon element, and spell resistance equal to 10 + character level. Requires Resistance 2. This compound defensive package is recorded for manual adjudication.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxDrBody",
+                            "name":  "Dragon Body",
+                            "summary":  "Form of the Dragon II, 10 min/level/day",
+                            "description":  "If at least three of Claws, Wings, Resistance 2, Resistance 3, and Natural Armor are known, use Form of the Dragon II for 10 minutes per character level per day. The duration may be divided. Record and validate the qualifying powers manually.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxBrth1",
+                            "name":  "Dragon: Breath Attack 1",
+                            "summary":  "2/day; 30-ft cone or 60-ft line; 1d4/level",
+                            "description":  "Twice per day, breathe in the ancestor dragon\u0027s shape: 30-foot cone or 60-foot line, dealing 1d4 damage per character level of the ancestor\u0027s energy type. Record the dragon type and save DC in notes.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxBrth2",
+                            "name":  "Dragon: Breath Attack 2",
+                            "summary":  "3/day; 60-ft cone or 120-ft line; 1d8/level",
+                            "description":  "Three times per day, breathe a 60-foot cone or 120-foot line dealing 1d8 damage per character level of the ancestor\u0027s energy type. Requires Breath Attack 1.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxBrth3",
+                            "name":  "Dragon: Breath Attack 3",
+                            "summary":  "5/day; 90-ft cone or 180-ft line; 1d12/level",
+                            "description":  "Five times per day, breathe a 90-foot cone or 180-foot line dealing 1d12 damage per character level of the ancestor\u0027s energy type. Requires Breath Attack 2.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxFEnL",
+                            "name":  "Fey: Lesser Enhance Enchantment",
+                            "summary":  "Enchantment spell DC +1",
+                            "description":  "Increase the save DC of Enchantment spells by 1. This selection records the focused spell-school bonus; confirm the bonus when casting.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxFEnG",
+                            "name":  "Fey: Greater Enhance Enchantment",
+                            "summary":  "Enchantment can affect normally immune creatures",
+                            "description":  "Enchantment spells can affect creatures normally immune to them; such creatures receive a +4 bonus on the save (equivalent to spell DC -4). Requires Lesser Enhance Enchantment.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxFEnM",
+                            "name":  "Fey: Master Enhance Enchantment",
+                            "summary":  "Enchantment DC +1/5 levels",
+                            "description":  "Gain an additional +1 to Enchantment spell save DCs for every 5 character levels. Requires Greater Enhance Enchantment. Confirm the level-scaled DC bonus when casting.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxELRes",
+                            "name":  "Elemental: Lesser Resistance",
+                            "summary":  "Resistance 20 to ancestor element",
+                            "description":  "Gain resistance 20 to the ancestor\u0027s element. This ancestor-linked value is recorded for manual adjudication; do not select a separate Energy Resistance power unless it is independently earned.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEGRes",
+                            "name":  "Elemental: Greater Resistance",
+                            "summary":  "Element immunity; opposite vulnerability",
+                            "description":  "Become immune to the ancestor\u0027s element and vulnerable to its opposite element. Requires Lesser Resistance. This compound immunity/vulnerability package is recorded for manual adjudication.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEMRes",
+                            "name":  "Elemental: Master Resistance",
+                            "summary":  "Heal half damage from ancestor element",
+                            "description":  "When damaged by the ancestor\u0027s element, instead heal an amount equal to half the damage. Requires Greater Resistance. Resolve this campaign healing rule manually.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxELSpl",
+                            "name":  "Elemental: Lesser Spell Ability",
+                            "summary":  "Elemental Fireball 2/day, no level cap",
+                            "description":  "Use an elemental version of Fireball twice per day with no caster-level cap. Record the ancestor element and save DC in notes.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEGSpl",
+                            "name":  "Elemental: Greater Spell Ability",
+                            "summary":  "Upgrade Fireball; elemental Cone of Cold 2/day",
+                            "description":  "Gain one additional daily use of the Lesser elemental Fireball and an elemental Cone of Cold twice per day with no caster-level cap. Requires Lesser Spell Ability.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEMSpl",
+                            "name":  "Elemental: Master Spell Ability",
+                            "summary":  "Elemental Fire Storm 2/day",
+                            "description":  "Use an elemental Fire Storm twice per day as the Oracle spell. Requires Greater Spell Ability.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxELBdy",
+                            "name":  "Elemental: Lesser Elemental Body",
+                            "summary":  "Elemental Body I 1/day",
+                            "description":  "Use Elemental Body I once per day, matching the ancestor element.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEGBdy",
+                            "name":  "Elemental: Greater Elemental Body",
+                            "summary":  "Elemental Body III 1/day",
+                            "description":  "Use Elemental Body III once per day, matching the ancestor element. Requires Lesser Elemental Body.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEMBdy",
+                            "name":  "Elemental: Master Elemental Body",
+                            "summary":  "Elemental Body IV, 10 min/level/day",
+                            "description":  "Use Elemental Body IV for 10 minutes per character level per day; duration need not be consecutive. Requires Greater Elemental Body.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxELNSt",
+                            "name":  "Elemental: Lesser Non-standard Body",
+                            "summary":  "Light fortification",
+                            "description":  "Gain light fortification. Resolve the campaign fortification roll manually.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEGNSt",
+                            "name":  "Elemental: Greater Non-standard Body",
+                            "summary":  "Moderate fortification",
+                            "description":  "Upgrade to moderate fortification. Requires Lesser Non-standard Body. Resolve the campaign fortification roll manually.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxEMNSt",
+                            "name":  "Elemental: Master Non-standard Body",
+                            "summary":  "15th-level elemental bloodline body",
+                            "description":  "Gain the Elemental Body effect equivalent to the 15th-level Sorcerer elemental bloodline power. Requires Greater Non-standard Body.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxULegIt",
+                            "name":  "Universal: Lesser Mythic Legendary Item",
+                            "summary":  "Legendary item: 2 powers",
+                            "description":  "Grant a legendary item 2 Legendary Item powers. Select and track the item powers through Hero Lab\u0027s normal mythic item workflow where available.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUGLeg",
+                            "name":  "Universal: Greater Mythic Legendary Item",
+                            "summary":  "Add 3 legendary item powers",
+                            "description":  "Add 3 Legendary Item powers. Requires Lesser Mythic Legendary Item.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUMLeg",
+                            "name":  "Universal: Master Mythic Legendary Item",
+                            "summary":  "Add 5 legendary item powers",
+                            "description":  "Add 5 Legendary Item powers. Requires Greater Mythic Legendary Item.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxULAni",
+                            "name":  "Universal: Lesser Animal Companion",
+                            "summary":  "Animal companion at half character level",
+                            "description":  "Gain an animal companion as a druid of one-half character level. Create or adjust the companion through Hero Lab\u0027s companion workflow.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUGAni",
+                            "name":  "Universal: Greater Animal Companion",
+                            "summary":  "Animal companion as ranger",
+                            "description":  "Upgrade the animal companion to progress as a ranger. Requires Lesser Animal Companion.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUMAni",
+                            "name":  "Universal: Master Animal Companion",
+                            "summary":  "Animal companion as druid; +1 template",
+                            "description":  "Upgrade the animal companion to progress as a druid and add a +1 template to the companion. Requires Greater Animal Companion.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxULTmp",
+                            "name":  "Universal: Lesser Template",
+                            "summary":  "Add a +1 CR template",
+                            "description":  "Add a +1 CR template to the PC, animal companion, or cohort. Add the chosen template separately in Hero Lab; this power records entitlement.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUGTmp",
+                            "name":  "Universal: Greater Template",
+                            "summary":  "Upgrade to a +2 CR template",
+                            "description":  "Upgrade the selected template to +2 CR. Requires Lesser Template.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUMTmp",
+                            "name":  "Universal: Master Template",
+                            "summary":  "Upgrade to a +3 CR template",
+                            "description":  "Upgrade the selected template to +3 CR. Requires Greater Template.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        },
+                        {
+                            "id":  "mCdxUBoon",
+                            "name":  "Universal: Boon to City or Holding",
+                            "summary":  "GM-negotiated holding boon",
+                            "description":  "Grant a boon to a city or holding. The exact benefit is negotiated with the GM and recorded in campaign notes.",
+                            "prerequisiteMessages":  [
+
+                                                     ]
+                        }
+                    ],
+    "fatalFlaws":  [
+                       {
+                           "id":  "xCFF001",
+                           "number":  1,
+                           "name":  "No Time for Book Learning",
+                           "description":  "Cannot read."
+                       },
+                       {
+                           "id":  "xCFF002",
+                           "number":  2,
+                           "name":  "Unlucky",
+                           "description":  "−1 to all saves."
+                       },
+                       {
+                           "id":  "xCFF003",
+                           "number":  3,
+                           "name":  "Unskilled",
+                           "description":  "−2 to all skill checks."
+                       },
+                       {
+                           "id":  "xCFF004",
+                           "number":  4,
+                           "name":  "Stiff",
+                           "description":  "−3 to Reflex saves."
+                       },
+                       {
+                           "id":  "xCFF005",
+                           "number":  5,
+                           "name":  "Unfocused",
+                           "description":  "−3 to Will saves."
+                       },
+                       {
+                           "id":  "xCFF006",
+                           "number":  6,
+                           "name":  "Sickly",
+                           "description":  "−3 to Fortitude saves."
+                       },
+                       {
+                           "id":  "xCFF007",
+                           "number":  7,
+                           "name":  "Naive",
+                           "description":  "−10 to Sense Motive."
+                       },
+                       {
+                           "id":  "xCFF008",
+                           "number":  8,
+                           "name":  "Honest",
+                           "description":  "Will save to lie."
+                       },
+                       {
+                           "id":  "xCFF009",
+                           "number":  9,
+                           "name":  "Awkward",
+                           "description":  "−10 to Diplomacy."
+                       },
+                       {
+                           "id":  "xCFF010",
+                           "number":  10,
+                           "name":  "Ignorant",
+                           "description":  "−4 Intelligence."
+                       },
+                       {
+                           "id":  "xCFF011",
+                           "number":  11,
+                           "name":  "Martyr",
+                           "description":  "Will save not to prioritize allies below 50% hit points."
+                       },
+                       {
+                           "id":  "xCFF012",
+                           "number":  12,
+                           "name":  "Mercy",
+                           "description":  "Will save to deal lethal damage."
+                       },
+                       {
+                           "id":  "xCFF013",
+                           "number":  13,
+                           "name":  "Impatient",
+                           "description":  "−10 to Stealth."
+                       },
+                       {
+                           "id":  "xCFF014",
+                           "number":  14,
+                           "name":  "Dragon Tongued",
+                           "description":  "Can speak only Draconic."
+                       },
+                       {
+                           "id":  "xCFF015",
+                           "number":  15,
+                           "name":  "Arrow Magnet",
+                           "description":  "−4 AC against ranged attacks."
+                       },
+                       {
+                           "id":  "xCFF016",
+                           "number":  16,
+                           "name":  "Curious",
+                           "description":  "Will save not to investigate."
+                       },
+                       {
+                           "id":  "xCFF017",
+                           "number":  17,
+                           "name":  "Trap-lover",
+                           "description":  "Will save not to participate in disabling traps."
+                       },
+                       {
+                           "id":  "xCFF018",
+                           "number":  18,
+                           "name":  "Frail",
+                           "description":  "−4 Constitution."
+                       },
+                       {
+                           "id":  "xCFF019",
+                           "number":  19,
+                           "name":  "Weak",
+                           "description":  "−2 Strength; cannot be improved."
+                       },
+                       {
+                           "id":  "xCFF020",
+                           "number":  20,
+                           "name":  "Gambling Addict",
+                           "description":  "Will save not to gamble, or must gamble once per day."
+                       },
+                       {
+                           "id":  "xCFF021",
+                           "number":  21,
+                           "name":  "Can\u0027t Back Down",
+                           "description":  "Will save to end a conflict."
+                       },
+                       {
+                           "id":  "xCFF022",
+                           "number":  22,
+                           "name":  "Wrathful",
+                           "description":  "Will save not to target someone who injures an ally."
+                       },
+                       {
+                           "id":  "xCFF023",
+                           "number":  23,
+                           "name":  "Alcoholic",
+                           "description":  "Will save not to drink each day."
+                       },
+                       {
+                           "id":  "xCFF024",
+                           "number":  24,
+                           "name":  "Kleptomaniac",
+                           "description":  "Will save not to steal a trinket each day."
+                       },
+                       {
+                           "id":  "xCFF025",
+                           "number":  25,
+                           "name":  "Secretive",
+                           "description":  "Will save to share personal information."
+                       },
+                       {
+                           "id":  "xCFF026",
+                           "number":  26,
+                           "name":  "Can\u0027t Keep a Secret",
+                           "description":  "Will save not to reveal a personal secret the first time you see that person each day."
+                       },
+                       {
+                           "id":  "xCFF027",
+                           "number":  27,
+                           "name":  "Narcissist",
+                           "description":  "Will save not to be stunned for 1 round when seeing your reflection."
+                       },
+                       {
+                           "id":  "xCFF028",
+                           "number":  28,
+                           "name":  "Penny-pincher",
+                           "description":  "Will save to spend more than 10% of wealth."
+                       },
+                       {
+                           "id":  "xCFF029",
+                           "number":  29,
+                           "name":  "Speak in Third Person",
+                           "description":  "Must always speak in the third person."
+                       },
+                       {
+                           "id":  "xCFF030",
+                           "number":  30,
+                           "name":  "Thinks They Can Speak to Animals",
+                           "description":  "Believes they can speak to animals, but cannot."
+                       },
+                       {
+                           "id":  "xCFF031",
+                           "number":  31,
+                           "name":  "Vengeful",
+                           "description":  "Will save not to target the last creature to hit you in combat."
+                       },
+                       {
+                           "id":  "xCFF032",
+                           "number":  32,
+                           "name":  "Absent-minded",
+                           "description":  "20% chance to forget to equip an item before conflict."
+                       },
+                       {
+                           "id":  "xCFF033",
+                           "number":  33,
+                           "name":  "Goblinphobia",
+                           "description":  "Will save not to flee from goblinoids."
+                       },
+                       {
+                           "id":  "xCFF034",
+                           "number":  34,
+                           "name":  "Fear of the Dark",
+                           "description":  "Must always have a light source; Will save against fear."
+                       },
+                       {
+                           "id":  "xCFF035",
+                           "number":  35,
+                           "name":  "Hemophilia",
+                           "description":  "Slashing damage causes 1 bleed damage."
+                       },
+                       {
+                           "id":  "xCFF036",
+                           "number":  36,
+                           "name":  "Nudist",
+                           "description":  "Cannot wear armor."
+                       },
+                       {
+                           "id":  "xCFF037",
+                           "number":  37,
+                           "name":  "Warrior of the Phalanx",
+                           "description":  "−4 AC while not adjacent to an ally."
+                       },
+                       {
+                           "id":  "xCFF038",
+                           "number":  38,
+                           "name":  "Can\u0027t Save Money",
+                           "description":  "Will save not to spend wealth."
+                       },
+                       {
+                           "id":  "xCFF039",
+                           "number":  39,
+                           "name":  "Beady Eyes",
+                           "description":  "Darkvision becomes low-light vision; low-light vision becomes normal vision."
+                       },
+                       {
+                           "id":  "xCFF040",
+                           "number":  40,
+                           "name":  "Chivalrous",
+                           "description":  "Will save to attack someone of the opposite gender."
+                       },
+                       {
+                           "id":  "xCFF041",
+                           "number":  41,
+                           "name":  "Code of Arms",
+                           "description":  "−3 to attacks against someone using a worse weapon than yours."
+                       },
+                       {
+                           "id":  "xCFF042",
+                           "number":  42,
+                           "name":  "Coward",
+                           "description":  "−5 on fear checks."
+                       },
+                       {
+                           "id":  "xCFF043",
+                           "number":  43,
+                           "name":  "Lightweight",
+                           "description":  "Carried gear counts as twice its normal weight."
+                       },
+                       {
+                           "id":  "xCFF044",
+                           "number":  44,
+                           "name":  "Glory-hound",
+                           "description":  "−3 AC until you drop an opponent in combat."
+                       },
+                       {
+                           "id":  "xCFF045",
+                           "number":  45,
+                           "name":  "Honor the Duel",
+                           "description":  "Will save to attack someone already attacked that round."
+                       },
+                       {
+                           "id":  "xCFF046",
+                           "number":  46,
+                           "name":  "Love of Nature",
+                           "description":  "Will save to attack animals, plants, vermin, or magical beasts."
+                       },
+                       {
+                           "id":  "xCFF047",
+                           "number":  47,
+                           "name":  "Metal Intolerance",
+                           "description":  "Cannot use metal weapons, armor, or magic items."
+                       },
+                       {
+                           "id":  "xCFF048",
+                           "number":  48,
+                           "name":  "Mysterious Illness",
+                           "description":  "Roll twice and take the worse result on Fortitude saves against nausea and sickness."
+                       },
+                       {
+                           "id":  "xCFF049",
+                           "number":  49,
+                           "name":  "Weapon Bound",
+                           "description":  "Proficient only with your deity\u0027s favored weapon."
+                       },
+                       {
+                           "id":  "xCFF050",
+                           "number":  50,
+                           "name":  "Partially Blind",
+                           "description":  "Vision is limited to 30 feet."
+                       },
+                       {
+                           "id":  "xCFF051",
+                           "number":  51,
+                           "name":  "Blind",
+                           "description":  "Permanently blind; gains Blind-Fight as a bonus feat."
+                       },
+                       {
+                           "id":  "xCFF052",
+                           "number":  52,
+                           "name":  "Chronic Disease",
+                           "description":  "Cannot run."
+                       },
+                       {
+                           "id":  "xCFF053",
+                           "number":  53,
+                           "name":  "Callous",
+                           "description":  "−4 Charisma."
+                       },
+                       {
+                           "id":  "xCFF054",
+                           "number":  54,
+                           "name":  "Fear of Starvation",
+                           "description":  "Shaken while carrying fewer than 30 days of rations."
+                       },
+                       {
+                           "id":  "xCFF055",
+                           "number":  55,
+                           "name":  "Dark Prophecy",
+                           "description":  "Fortitude save or be stunned for 1d6 rounds after a vision of a dark future."
+                       },
+                       {
+                           "id":  "xCFF056",
+                           "number":  56,
+                           "name":  "Dyslexia",
+                           "description":  "−3 to literacy and Knowledge checks."
+                       },
+                       {
+                           "id":  "xCFF057",
+                           "number":  57,
+                           "name":  "Hubris",
+                           "description":  "−3 to all skills against someone who has slighted you."
+                       },
+                       {
+                           "id":  "xCFF058",
+                           "number":  58,
+                           "name":  "Easily Possessed",
+                           "description":  "−4 against enchantment."
+                       },
+                       {
+                           "id":  "xCFF059",
+                           "number":  59,
+                           "name":  "Stubby Fingers",
+                           "description":  "−2 to ranged attacks, Disable Device, and one-handed weapon attacks."
+                       },
+                       {
+                           "id":  "xCFF060",
+                           "number":  60,
+                           "name":  "Low-pain Threshold",
+                           "description":  "After losing at least half your HP from one hit, Fortitude save or fall unconscious until healed."
+                       },
+                       {
+                           "id":  "xCFF061",
+                           "number":  61,
+                           "name":  "Terrible Tumbler",
+                           "description":  "−4 to Dexterity-based skills."
+                       },
+                       {
+                           "id":  "xCFF062",
+                           "number":  62,
+                           "name":  "Motion Sickness",
+                           "description":  "−2 to Ride; failure causes nausea."
+                       },
+                       {
+                           "id":  "xCFF063",
+                           "number":  63,
+                           "name":  "Mimosphobia",
+                           "description":  "Will save against fear near mimics and during treasure checks."
+                       },
+                       {
+                           "id":  "xCFF064",
+                           "number":  64,
+                           "name":  "Urbanite",
+                           "description":  "−5 to Knowledge (nature) and Survival."
+                       },
+                       {
+                           "id":  "xCFF065",
+                           "number":  65,
+                           "name":  "Giantophobia",
+                           "description":  "Will save against fear near giants."
+                       },
+                       {
+                           "id":  "xCFF066",
+                           "number":  66,
+                           "name":  "Fear of the Gods",
+                           "description":  "Will save or become shaken for 3 rounds when gods are mentioned."
+                       },
+                       {
+                           "id":  "xCFF067",
+                           "number":  67,
+                           "name":  "Fear of the Opposite Sex",
+                           "description":  "Will save or become shaken."
+                       },
+                       {
+                           "id":  "xCFF068",
+                           "number":  68,
+                           "name":  "Fear of Fire",
+                           "description":  "Will save or become shaken."
+                       },
+                       {
+                           "id":  "xCFF069",
+                           "number":  69,
+                           "name":  "Fear of Water",
+                           "description":  "Will save or become shaken."
+                       },
+                       {
+                           "id":  "xCFF070",
+                           "number":  70,
+                           "name":  "Hot-blooded",
+                           "description":  "−5 on saves against cold."
+                       },
+                       {
+                           "id":  "xCFF071",
+                           "number":  71,
+                           "name":  "Never Back Down",
+                           "description":  "Will save to withdraw or retreat."
+                       },
+                       {
+                           "id":  "xCFF072",
+                           "number":  72,
+                           "name":  "Deep Scar",
+                           "description":  "−4 to Strength-based skill checks."
+                       },
+                       {
+                           "id":  "xCFF073",
+                           "number":  73,
+                           "name":  "Mute",
+                           "description":  "Cannot speak."
+                       },
+                       {
+                           "id":  "xCFF074",
+                           "number":  74,
+                           "name":  "Lame",
+                           "description":  "−10 feet to movement."
+                       },
+                       {
+                           "id":  "xCFF075",
+                           "number":  75,
+                           "name":  "Fear of Ghosts/Undead",
+                           "description":  "Will save against fear near undead."
+                       },
+                       {
+                           "id":  "xCFF076",
+                           "number":  76,
+                           "name":  "Cacophobia",
+                           "description":  "Will save against fear near aberrations."
+                       },
+                       {
+                           "id":  "xCFF077",
+                           "number":  77,
+                           "name":  "Monologue",
+                           "description":  "Will save not to spend the first 1d3 rounds of combat explaining or monologuing."
+                       },
+                       {
+                           "id":  "xCFF078",
+                           "number":  78,
+                           "name":  "Unreactive",
+                           "description":  "−5 initiative."
+                       },
+                       {
+                           "id":  "xCFF079",
+                           "number":  79,
+                           "name":  "Bravado",
+                           "description":  "Cannot receive a dodge bonus to AC."
+                       },
+                       {
+                           "id":  "xCFF080",
+                           "number":  80,
+                           "name":  "Skinny-dipper",
+                           "description":  "Will save to enter water while carrying gear."
+                       },
+                       {
+                           "id":  "xCFF081",
+                           "number":  81,
+                           "name":  "Slow-healing",
+                           "description":  "Fortitude save or receive only half the normal healing."
+                       },
+                       {
+                           "id":  "xCFF082",
+                           "number":  82,
+                           "name":  "Insomniac",
+                           "description":  "Fortitude save to sleep unless exhausted."
+                       },
+                       {
+                           "id":  "xCFF083",
+                           "number":  83,
+                           "name":  "Zoophobia",
+                           "description":  "Will save or become shaken near animals."
+                       },
+                       {
+                           "id":  "xCFF084",
+                           "number":  84,
+                           "name":  "Catoptrophobia",
+                           "description":  "Will save or become shaken near reflective surfaces."
+                       },
+                       {
+                           "id":  "xCFF085",
+                           "number":  85,
+                           "name":  "Misled",
+                           "description":  "Once per session, the GM triggers doubts about the character\u0027s choices."
+                       },
+                       {
+                           "id":  "xCFF086",
+                           "number":  86,
+                           "name":  "Vulnerable",
+                           "description":  "−2 AC."
+                       },
+                       {
+                           "id":  "xCFF087",
+                           "number":  87,
+                           "name":  "Comfort Object",
+                           "description":  "−5 to all rolls while not holding the comfort object."
+                       },
+                       {
+                           "id":  "xCFF088",
+                           "number":  88,
+                           "name":  "Murky-eyed",
+                           "description":  "Roll twice and take the worse result against concealment."
+                       },
+                       {
+                           "id":  "xCFF089",
+                           "number":  89,
+                           "name":  "Easily Distracted",
+                           "description":  "−5 Perception."
+                       },
+                       {
+                           "id":  "xCFF090",
+                           "number":  90,
+                           "name":  "Acrophobia",
+                           "description":  "Will save against fear while flying or near ledges."
+                       },
+                       {
+                           "id":  "xCFF091",
+                           "number":  91,
+                           "name":  "Weak Stomach",
+                           "description":  "Fortitude save to keep down potions."
+                       },
+                       {
+                           "id":  "xCFF092",
+                           "number":  92,
+                           "name":  "Righteousness",
+                           "description":  "Will save to allow the ends to justify the means."
+                       },
+                       {
+                           "id":  "xCFF093",
+                           "number":  93,
+                           "name":  "Believes They Have Magic",
+                           "description":  "Must attempt to “use” nonexistent magic at least once per session."
+                       },
+                       {
+                           "id":  "xCFF094",
+                           "number":  94,
+                           "name":  "Flirt",
+                           "description":  "Must spend the first combat round trying to talk or flirt out of combat."
+                       },
+                       {
+                           "id":  "xCFF095",
+                           "number":  95,
+                           "name":  "Klutz",
+                           "description":  "−3 CMD against disarm and trip; −3 Acrobatics."
+                       },
+                       {
+                           "id":  "xCFF096",
+                           "number":  96,
+                           "name":  "Masochist",
+                           "description":  "Will save not to become shaken after taking damage."
+                       },
+                       {
+                           "id":  "xCFF097",
+                           "number":  97,
+                           "name":  "Senile",
+                           "description":  "−4 Wisdom."
+                       },
+                       {
+                           "id":  "xCFF098",
+                           "number":  98,
+                           "name":  "Smartest in the Room",
+                           "description":  "May make Knowledge checks untrained and refuses others\u0027 combat advice derived from Knowledge checks."
+                       },
+                       {
+                           "id":  "xCFF099",
+                           "number":  99,
+                           "name":  "Zealot",
+                           "description":  "Will save not to attack someone who insults your god or goddess."
+                       },
+                       {
+                           "id":  "xCFF100",
+                           "number":  100,
+                           "name":  "Player Choice",
+                           "description":  "Choose a custom humorous flaw with the GM."
+                       },
+                       {
+                           "id":  "xCFF101",
+                           "number":  101,
+                           "name":  "Paranoia",
+                           "description":  "On a failed Fatal Flaw save, must act on paranoid impulses, such as spying on people or taking excessive precautions."
+                       },
+                       {
+                           "id":  "xCFF102",
+                           "number":  102,
+                           "name":  "Misjudging Intentions",
+                           "description":  "-20 to Sense Motive checks when the subject is a woman."
+                       }
+                   ]
+}

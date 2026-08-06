@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+/.idea/
+.DS_Store
+/build
+/rules/build
+/.kotlin
+/tmp/
+/out/
+*.class
+__pycache__/
+*.py[cod]
+local.properties

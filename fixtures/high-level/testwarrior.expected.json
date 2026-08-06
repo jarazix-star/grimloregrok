@@ -1,0 +1,27 @@
+{
+  "character": {
+    "name": "Testwarrior",
+    "levels": {
+      "fighter": 20,
+      "barbarian": 10,
+      "total": 30
+    },
+    "startingStrength": 18,
+    "advancementIncreases": [4, 8, 12, 16, 20, 24, 28],
+    "finalStrength": 25,
+    "fractionalBaseBonuses": true
+  },
+  "combat": {
+    "baseAttackBonus": 30,
+    "combatManeuverBonus": 37,
+    "combatManeuverDefense": 49,
+    "savingThrows": {
+      "fortitude": 20,
+      "reflex": 12,
+      "will": 11
+    }
+  },
+  "resources": {
+    "rageRoundsPerDay": 25
+  }
+}

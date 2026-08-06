@@ -1,0 +1,71 @@
+{
+  "source": "C:/Users/coutu/Documents/Codex/Testmage.por",
+  "character": {
+    "name": "Testmage",
+    "levels": {
+      "wizard": 20,
+      "loremaster": 10,
+      "total": 30
+    },
+    "startingIntelligence": 18,
+    "advancementIncreases": [4, 8, 12, 16, 20, 24, 28],
+    "finalIntelligence": 25,
+    "fractionalBaseBonuses": true
+  },
+  "spellcasting": {
+    "class": "wizard",
+    "casterLevel": 30,
+    "concentration": 37,
+    "maximumSpellLevel": 9,
+    "slotsPerDay": {
+      "0": 4,
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 5,
+      "5": 5,
+      "6": 5,
+      "7": 5,
+      "8": 4,
+      "9": 4
+    },
+    "saveDcBySpellLevel": {
+      "0": 17,
+      "1": 18,
+      "2": 19,
+      "3": 20,
+      "4": 21,
+      "5": 22,
+      "6": 23,
+      "7": 24,
+      "8": 25,
+      "9": 26
+    }
+  },
+  "combat": {
+    "baseAttackBonus": 15,
+    "initiative": 3,
+    "armorClass": {
+      "normal": 13,
+      "touch": 13,
+      "flatFooted": 10
+    },
+    "combatManeuverBonus": 18,
+    "combatManeuverDefense": 28,
+    "savingThrows": {
+      "fortitude": 10,
+      "reflex": 13,
+      "will": 17
+    }
+  },
+  "classFeatures": {
+    "loremasterLoreBonus": 5,
+    "trueLoreUsesPerDay": 1
+  },
+  "notes": [
+    "Hero Lab preserves the Wizard 20 slot table while Loremaster advances caster level to 30.",
+    "Hero Lab reports epic spellcasting as unsupported; no spell levels above 9 are expected.",
+    "The Human flexible +2 is assigned to Dexterity, raising Dexterity from 14 to 16 and Reflex from +12 to +13.",
+    "Agile Maneuvers uses Dexterity for CMB, producing +18 at BAB +15."
+  ]
+}

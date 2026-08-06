@@ -1,0 +1,200 @@
+[
+  {
+    "archetypeId": "arcanist_tarot_student",
+    "grantedFeats": [{ "ids": ["general_psychic_sensitivity"] }],
+    "sourceFeatureIds": ["arcanist_tarot_student_psychic_reader"],
+    "provenance": "Paizo Arcanist archetypes, Psychic Reader; source-text sha256=1ed5f63ccaadf6c5993bff7fe2aa3c76401a11930930631376db603df29141ea"
+  },
+  {
+    "archetypeId": "bloodrager_bloody_knuckled_rowdy",
+    "grantedFeats": [{ "ids": ["improved_unarmed_strike"] }],
+    "sourceFeatureIds": ["bloodrager_bloody_knuckled_rowdy_pugilist"],
+    "provenance": "Paizo Bloodrager archetypes, Pugilist; source-text sha256=d1e8ae801791be04450f8b027983b8999dc8a254d3f92a403e68b50574f594b6"
+  },
+  {
+    "archetypeId": "bloodrager_hag_riven",
+    "modifiers": [
+      {
+        "minimumLevel": 7,
+        "target": "ARMOR_CLASS",
+        "amount": { "base": 1, "levelOffset": 7, "levelsPerStep": 3, "perStep": 1, "maximum": 5 },
+        "bonusType": "NATURAL_ARMOR"
+      },
+      {
+        "minimumLevel": 7,
+        "target": "FLAT_FOOTED_ARMOR_CLASS",
+        "amount": { "base": 1, "levelOffset": 7, "levelsPerStep": 3, "perStep": 1, "maximum": 5 },
+        "bonusType": "NATURAL_ARMOR"
+      }
+    ],
+    "sourceFeatureIds": ["bloodrager_hag_riven_scarred_hide"],
+    "provenance": "Paizo Bloodrager archetypes, Scarred Hide; source-text sha256=3fe754e7e426e53fff076650a6faef5ca9dab0fb07c04ea2f9a0a57bc24704b1"
+  },
+  {
+    "archetypeId": "brawler_living_avalanche",
+    "grantedFeats": [
+      { "minimumLevel": 2, "ids": ["improved_overrun"] },
+      { "minimumLevel": 5, "ids": ["improved_bull_rush"] }
+    ],
+    "sourceFeatureIds": ["brawler_living_avalanche_earth_discipline"],
+    "provenance": "Paizo Brawler archetypes, Earth Discipline; source-text sha256=2f40cec4c480a55ae44933e0beee920257ba35405c0e4b887ff4180064e9e09d"
+  },
+  {
+    "archetypeId": "hunter_treestrider",
+    "grantedFeats": [{ "minimumLevel": 2, "ids": ["improved_unarmed_strike"] }],
+    "sourceFeatureIds": ["hunter_treestrider_improved_unarmed_strike"],
+    "provenance": "Paizo Hunter archetypes, Improved Unarmed Strike; source-text sha256=fad14c52bf021596784459a5acafea67dc387f966c15be62390a085750a83ef5"
+  },
+  {
+    "archetypeId": "investigator_demolitionist",
+    "grantedFeats": [{ "minimumLevel": 2, "ids": ["improved_sunder"] }],
+    "sourceFeatureIds": ["investigator_demolitionist_structural_knowledge"],
+    "provenance": "Paizo Investigator archetypes, Structural Knowledge; source-text sha256=fe5b7851e2c29e44c90f6e138db80b44b4ef9996d1c088b92e94e585c742f53e"
+  },
+  {
+    "archetypeId": "investigator_jinyiwei",
+    "modifiers": [
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_FORTITUDE",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 3, "perStep": 1, "maximum": 6 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_ENCHANTMENT"
+      },
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_REFLEX",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 3, "perStep": 1, "maximum": 6 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_ENCHANTMENT"
+      },
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_WILL",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 3, "perStep": 1, "maximum": 6 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_ENCHANTMENT"
+      },
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_FORTITUDE",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 3, "perStep": 1, "maximum": 6 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_ILLUSION"
+      },
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_REFLEX",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 3, "perStep": 1, "maximum": 6 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_ILLUSION"
+      },
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_WILL",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 3, "perStep": 1, "maximum": 6 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_ILLUSION"
+      }
+    ],
+    "sourceFeatureIds": ["investigator_jinyiwei_celestial_insight"],
+    "provenance": "Paizo Investigator archetypes, Celestial Insight; source-text sha256=70a26efbedef3cfeb6cc1576becae98d3dd194143ac51fbaee0916b1d86fa31d"
+  },
+  {
+    "archetypeId": "investigator_malice_binder",
+    "modifiers": [
+      {
+        "minimumLevel": 8,
+        "target": "COMBAT_MANEUVER_BONUS",
+        "amount": { "base": 2 },
+        "bonusType": "COMPETENCE",
+        "condition": "AGAINST_STEAL"
+      }
+    ],
+    "grantedFeats": [
+      { "ids": ["combat_improved_steal_combat"] },
+      { "minimumLevel": 8, "ids": ["combat_quick_steal_combat"] }
+    ],
+    "sourceFeatureIds": [
+      "investigator_malice_binder_take_a_bit",
+      "investigator_malice_binder_take_a_bit_more"
+    ],
+    "provenance": "Paizo Investigator archetypes, Take a Bit and Take a Bit More; source-text sha256=1667f646e9dc64fb0acb63cf2d61e852685eac53edb79bfea79b9f23973e5299"
+  },
+  {
+    "archetypeId": "investigator_relentless_inspector",
+    "modifiers": [
+      {
+        "minimumLevel": 3,
+        "target": "SKILL",
+        "skillId": "perception",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 6, "perStep": 1, "maximum": 3 }
+      },
+      {
+        "minimumLevel": 3,
+        "target": "SAVE_WILL",
+        "amount": { "base": 1, "levelOffset": 3, "levelsPerStep": 6, "perStep": 1, "maximum": 3 }
+      }
+    ],
+    "sourceFeatureIds": ["investigator_relentless_inspector_keen_mind"],
+    "provenance": "Paizo Investigator archetypes, Keen Mind; source-text sha256=8bf748b537db86f496a872c714606050b6876db22f75137e73ad25ee2c01f33d"
+  },
+  {
+    "archetypeId": "skald_war_drummer",
+    "grantedFeats": [{ "minimumLevel": 7, "ids": ["craft_magic_arms_and_armor"] }],
+    "sourceFeatureIds": ["skald_war_drummer_weapon_master"],
+    "provenance": "Paizo Skald archetypes, Weapon Master; source-text sha256=9184d97568995e881f62cdd6e4160c7629fd8e797b1dd8024175f506ec3d5fe5"
+  },
+  {
+    "archetypeId": "slayer_bloody_jake",
+    "grantedFeats": [{ "minimumLevel": 6, "ids": ["general_learn_ranger_trap"] }],
+    "sourceFeatureIds": ["slayer_bloody_jake_sadistic_snare"],
+    "provenance": "Paizo Slayer archetypes, Sadistic Snare; source-text sha256=93aa937828489d2404c84aae4a829562c76ce201b78e6d6aee687311141b3453"
+  },
+  {
+    "archetypeId": "swashbuckler_daring_infiltrator",
+    "modifiers": [
+      {
+        "minimumLevel": 2,
+        "target": "SKILL",
+        "skillId": "bluff",
+        "amount": { "base": 1, "levelOffset": 2, "levelsPerStep": 4, "perStep": 1 }
+      }
+    ],
+    "sourceFeatureIds": ["swashbuckler_daring_infiltrator_quick_tongued"],
+    "provenance": "Paizo Swashbuckler archetypes, Quick-Tongued; source-text sha256=2cd99cd7ed00f5c221de662b01c984929622e5e4a5094fc39cc2a7b032c75d62"
+  },
+  {
+    "archetypeId": "swashbuckler_courser",
+    "grantedFeats": [
+      { "ids": ["dodge"] },
+      { "minimumLevel": 4, "ids": ["spring_attack"] }
+    ],
+    "sourceFeatureIds": [
+      "swashbuckler_courser_swift_target",
+      "swashbuckler_courser_confounding_target"
+    ],
+    "provenance": "Paizo Swashbuckler archetypes, Swift Target and Confounding Target; source-text sha256=4525a8d32aeb1197977b8874d9e1a894e6150487c741fbadbaaab1d126366abb"
+  },
+  {
+    "archetypeId": "warpriest_bulwark",
+    "grantedFeats": [{ "ids": ["shield_focus"] }],
+    "sourceFeatureIds": ["warpriest_bulwark_focus_shield"],
+    "provenance": "Paizo Warpriest archetypes, Focus Shield; source-text sha256=15e0e5023dffd293a84f3bdf2ae18288d777e90fc68d3634a5e7c91ebc015430"
+  },
+  {
+    "archetypeId": "warpriest_cult_leader",
+    "modifiers": [
+      { "target": "SKILL", "skillId": "disguise", "amount": { "base": 2 } },
+      { "target": "SKILL", "skillId": "stealth", "amount": { "base": 2 } }
+    ],
+    "sourceFeatureIds": ["warpriest_cult_leader_well_hidden"],
+    "provenance": "Paizo Warpriest archetypes, Well-Hidden; source-text sha256=7d6f942815b30acbfb385cac0099b5255f5ecd248328559f1688ad7b953678f8"
+  },
+  {
+    "archetypeId": "warpriest_shieldbearer",
+    "grantedFeats": [{ "ids": ["improved_shield_bash"] }],
+    "sourceFeatureIds": ["warpriest_shieldbearer_shield_adept"],
+    "provenance": "Paizo Warpriest archetypes, Shield Adept; source-text sha256=afd1bc84396fc01e5387feb709ed8852112c142b04d26d35d47f596d42b6ab70"
+  }
+]

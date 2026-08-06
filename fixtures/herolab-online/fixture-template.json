@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": "replace-with-stable-local-id",
+  "ruleQuestion": "",
+  "sourceCitations": [],
+  "heroLabObservation": {
+    "date": "",
+    "product": "Pathfinder 1st Edition",
+    "build": "",
+    "characterLabel": "Grimlore Audit - disposable case",
+    "validationMessages": []
+  },
+  "inputs": {
+    "options": [],
+    "race": "",
+    "classes": [],
+    "archetypes": [],
+    "abilityScores": {},
+    "choices": {},
+    "feats": [],
+    "spells": [],
+    "equipment": [],
+    "adjustments": []
+  },
+  "expected": {
+    "totals": {},
+    "breakdowns": {},
+    "resources": {},
+    "eligibility": {}
+  },
+  "resolution": {
+    "conclusion": "",
+    "grimloreTests": [],
+    "notes": ""
+  }
+}
